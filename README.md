@@ -144,7 +144,7 @@ Tested in VICE 3.7.1, loading the .tap on a 16 KB C16 (PAL and NTSC) and on a Pl
 automatic player has completed all eight harbours through the emulated joystick port, checking
 the screen against the game's memory at every piece.
 
-Not tested: other emulators, and real hardware.
+Tested on real Commodore 16 hardware.
 
 To run the automatic player you need VICE with its ROMs, Pillow (`pip install pillow`), a
 display and a finished build:
